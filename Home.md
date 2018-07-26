@@ -1,7 +1,7 @@
 UI library
 ==========
 
-# Release process
+## Release process
 
 * `git pull --ff-only origin master`
 * Update the changelog
