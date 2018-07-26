@@ -1,6 +1,3 @@
-UI library
-==========
-
 ## Release process
 
 * `git pull --ff-only origin master`
