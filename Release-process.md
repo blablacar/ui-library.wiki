@@ -43,7 +43,7 @@ Commit the updated changelog
 git commit -am 'Updated CHANGELOG'
 ```
 
-## Choose your version
+## `npm` versioning
 Then use this
 ```
 npm version <major|minor|patch>
@@ -59,18 +59,21 @@ npm publish
 ```
 You can check if your version has been deployed [here](https://www.npmjs.com/package/@blablacar/ui-library)
 ## Push everything
-* Push your 2 commits (Updated changelog and new version)
+Push your 2 commits (Updated changelog and new version)
 ```
 git push origin master
 ```
 
-* Push the version
+Push the version
 ```
 git push origin v<RELEASE_VERSION>
 ```
 
-* And, lastly, update the static Storybook
+## Storybook
+And, lastly, update the static Storybook
 ```
 npm run storybook-deploy
 ```
-Don't forget to copy the changelog of the version you published to the right **Slack channels** to inform people and move the **Jira tickets** to Done
+
+## Don't forget
+Copy the changelog of the version you published to the right **Slack channels** to inform people and move the **Jira tickets** to Done
