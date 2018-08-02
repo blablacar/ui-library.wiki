@@ -43,7 +43,7 @@ Commit the updated changelog
 git commit -am 'Updated CHANGELOG'
 ```
 
-## `npm` versioning
+## npm versioning
 Then use this
 ```
 npm version <major|minor|patch>
