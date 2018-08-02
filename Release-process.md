@@ -1,5 +1,3 @@
-# Release process
-
 ## Be up-to-date
 First of all, go on `master` branch
 ```
