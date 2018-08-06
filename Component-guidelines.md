@@ -8,7 +8,7 @@ The `options` of the component will be determined considering its needs, and it 
 - Restrictive to avoid the output of N different components with the same purpose.
 - Permissive, in a sense that a component is not specific for a feature, it's designed globally for BlaBlaCar.
 
-## How to write a good component ?
+## How to write a good component?
 
 - Give a generic name, the closest as possible to the web standard names (If my component only renders a classic textarea it would be Textarea)
 - Do not name the component for the role they play in your context, keep it simple and generic.
