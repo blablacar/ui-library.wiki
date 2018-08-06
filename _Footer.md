@@ -1,1 +1,0 @@
-Next: [Create (and delete) a UI component](https://github.com/blablacar/ui-library/wiki/Create-(and-delete)-a-UI-component)
