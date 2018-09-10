@@ -9,6 +9,12 @@ Get `master` up-to-date
 git pull --ff-only origin master
 ```
 
+Create a release branch
+```
+git co -b release/<VERSION_NUMBER> 
+```
+
+
 ## Changelog
 You should have something like that in the `CHANGELOG.md`
 ```
@@ -59,13 +65,15 @@ You can check if your version has been deployed [here](https://www.npmjs.com/pac
 ## Push everything
 Push your 2 commits (Updated changelog and new version)
 ```
-git push origin master
+git push origin release/<VERSION_NUMBER>
 ```
 
 Push the version
 ```
 git push origin v<RELEASE_VERSION>
 ```
+
+Create the Pull Request & Merge
 
 ## Storybook
 And, lastly, update the static Storybook
