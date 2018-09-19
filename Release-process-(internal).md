@@ -70,7 +70,7 @@ git push origin release/<VERSION_NUMBER>
 
 Push the version
 ```
-git push origin v<RELEASE_VERSION>
+git push origin v<VERSION_NUMBER>
 ```
 
 Create the Pull Request & Merge
