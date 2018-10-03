@@ -11,7 +11,7 @@ git pull --ff-only origin master
 
 Create a release branch
 ```
-git co -b release/<VERSION_NUMBER> 
+git checkout -b release/<VERSION_NUMBER> 
 ```
 
 
