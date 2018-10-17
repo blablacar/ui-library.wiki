@@ -44,7 +44,7 @@ Update the changelog with replacing `Unreleased` with the version you're going t
 
 Commit the updated changelog
 ```
-git commit -am 'Updated CHANGELOG'
+git commit -am "Changelog updated"
 ```
 
 ## npm versioning
