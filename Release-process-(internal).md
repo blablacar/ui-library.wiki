@@ -54,8 +54,8 @@ npm version <major|minor|patch>
 ```
 This will create a new commit with the version update in `package.json`
 - `patch` is to use for a release containing bug fixes and small additions
-- `minor` is to use for new non-breaking features 
-- `major` is to use breaking changes
+- `minor` is to use for backwards-compatible features
+- `major` is to use for breaking changes
 
 Then publish your new version
 ```
