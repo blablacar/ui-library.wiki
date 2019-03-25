@@ -57,11 +57,6 @@ This will create a new commit with the version update in `package.json`
 - `minor` is to use for backwards-compatible features
 - `major` is to use for breaking changes
 
-Then publish your new version
-```
-npm publish
-```
-You can check if your version has been deployed [here](https://www.npmjs.com/package/@blablacar/ui-library)
 ## Push everything
 Push your 2 commits (Updated changelog and new version)
 ```
@@ -74,6 +69,12 @@ git push origin v<VERSION_NUMBER>
 ```
 
 Create the Pull Request & Merge
+
+Once it's merged, then publish your new version
+```
+npm publish
+```
+You can check if your version has been deployed [here](https://www.npmjs.com/package/@blablacar/ui-library)
 
 ## Storybook
 And, lastly, update the static Storybook
