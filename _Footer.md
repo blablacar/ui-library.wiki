@@ -1,2 +1,0 @@
-- [Component guidelines](https://github.com/blablacar/ui-library/wiki/Component-guidelines)
-- [Release process](https://github.com/blablacar/ui-library/wiki/Release-process) (internal)
