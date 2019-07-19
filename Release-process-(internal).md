@@ -11,8 +11,9 @@ git pull --ff-only origin master
 
 Create a release branch
 ```
-git checkout -b release/<VERSION_NUMBER> 
+git checkout -b release/v<VERSION_NUMBER> 
 ```
+Where VERSION_NUMBER is the new version you want to release (see below) e.g. '8.7.0'
 
 
 ## Changelog
