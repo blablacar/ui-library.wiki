@@ -1,3 +1,5 @@
+> Releasing BlaBlaCar UI-Library is a task for maintainers (@blablacar/spa)
+
 ## Be up-to-date
 First of all, go on `master` branch
 ```
@@ -59,23 +61,30 @@ This will create a new commit with the version update in `package.json`
 - `major` is to use for breaking changes
 
 ## Push everything
-Push your 2 commits (Updated changelog and new version)
+Push the **release** branch and its commits _(Updated changelog and New version)_
+
 ```
 git push origin release/<VERSION_NUMBER>
 ```
 
-Push the version
+Also, push the version (the new tag that has been created)
 ```
 git push origin v<VERSION_NUMBER>
+
+OR
+
+git push --tags
 ```
 
-Create the Pull Request & Merge
+## Create the Pull Request & Merge
 
-Once it's merged, then publish your new version
+Create the Pull Request & Merge. Once it's merged, then you are able to **publish** a new version.
+
 ```
 npm publish
 ```
-You can check if your version has been deployed [here](https://www.npmjs.com/package/@blablacar/ui-library)
+
+To check if the new version has been deployed goes to [npm registry](https://www.npmjs.com/package/@blablacar/ui-library)
 
 ## Storybook
 And, lastly, update the static Storybook
