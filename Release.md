@@ -55,10 +55,12 @@ Then use this
 ```
 npm version <major|minor|patch>
 ```
-This will create a new commit with the version update in `package.json`
-- `patch` is to use for a release containing bug fixes and small additions
-- `minor` is to use for backwards-compatible features
-- `major` is to use for breaking changes
+This will create a new commit with the version update in `package.json`.
+We follow [semver 2.0](https://semver.org/)
+
+- `major` version when you make incompatible API changes,
+- `minor` version when you add functionality in a backwards compatible manner,
+- `patch` version when you make backwards compatible bug fixes.
 
 ## Push everything
 Push the **release** branch and its commits _(Updated changelog and New version)_
