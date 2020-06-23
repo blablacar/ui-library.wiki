@@ -6,4 +6,5 @@ Note that you will see a lot of the `kirk` word in the repo, on terminal command
 
 Wikis available (more to come):
 - [Component guidelines](https://github.com/blablacar/ui-library/wiki/Component-guidelines)
+- [Canary release](https://github.com/blablacar/ui-library/wiki/Canary-release) (internal)
 - [Release process](https://github.com/blablacar/ui-library/wiki/Release) (internal)
