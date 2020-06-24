@@ -50,7 +50,7 @@ Commit the updated changelog
 git commit -am "Changelog updated"
 ```
 
-## npm versioning
+## Semver versioning
 Then use this
 ```
 npm version <major|minor|patch>
@@ -61,6 +61,8 @@ We follow [semver 2.0](https://semver.org/)
 - `major` version when you make incompatible API changes,
 - `minor` version when you add functionality in a backwards compatible manner,
 - `patch` version when you make backwards compatible bug fixes.
+
+> If you are looking for a canary release, follow the [instructions](https://github.com/blablacar/ui-library/wiki/Canary-release) 
 
 ## Push everything
 Push the **release** branch and its commits _(Updated changelog and New version)_
