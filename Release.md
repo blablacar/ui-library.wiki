@@ -90,6 +90,12 @@ npm publish
 
 To check if the new version has been deployed goes to [npm registry](https://www.npmjs.com/package/@blablacar/ui-library)
 
+## Publish the Release on GH
+Create the release on GitHub [Releases Page](https://github.com/blablacar/ui-library/releases/new)
+- **Name** it with the version `vX.X.X` and pick the right **tag**
+- **Highlight** what has changed on this version _(basically copy/paste this part of the changelog.md file)_
+
+
 ## Storybook
 And, lastly, update the static Storybook
 ```
