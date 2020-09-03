@@ -73,10 +73,6 @@ git push origin release/<VERSION_NUMBER>
 
 Also, push the version (the new tag that has been created)
 ```
-git push origin v<VERSION_NUMBER>
-
-OR
-
 git push --tags
 ```
 
