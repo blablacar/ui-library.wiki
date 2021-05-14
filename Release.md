@@ -92,11 +92,5 @@ You can create a release on GitHub by visiting [Releases Page](https://github.co
 - **Highlight** what has changed on this version _(basically copy/paste this part of the changelog.md file)_
 
 
-## Storybook
-And, lastly, update the static Storybook
-```
-npm run storybook-deploy
-```
-
 ## Don't forget
 Copy the changelog of the version you published to the right **Slack channels** to inform people and move the **Jira tickets** to Done
