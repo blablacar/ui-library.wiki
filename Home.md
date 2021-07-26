@@ -5,6 +5,5 @@ Here you can browse several articles about how to use our library. Don't forget 
 Note that you will see a lot of the `kirk` word in the repo, on terminal commands as well as CSS. This comes from the original name of the project, if you were wondering (we may change it in the future)
 
 Wikis available (more to come):
-- [Component guidelines](https://github.com/blablacar/ui-library/wiki/Component-guidelines)
 - [Canary release](https://github.com/blablacar/ui-library/wiki/Canary-release) (internal)
 - [Release process](https://github.com/blablacar/ui-library/wiki/Release) (internal)
